@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Task Manager</h1>
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Enter task..." />
+        <select id="priority-select">
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="filters">
+        <select id="status-filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="done">Done</option>
+        </select>
+
+        <select id="priority-filter">
+          <option value="all">All</option>
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+
+      <div class="stats">
+        <span id="count-all">All:0</span>
+        <span id="count-active">Active:0</span>
+        <span id="count-done">Done:0</span>
+      </div>
+
+      <ul id="task-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
